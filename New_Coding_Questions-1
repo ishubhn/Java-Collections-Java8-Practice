@@ -1,0 +1,76 @@
+**CORE ARRAY QUESTIONS (Very High Probability)
+1.Reverse an array / string
+2.Find duplicates in array
+3.Remove duplicates
+4.Two Sum problem
+5.Maximum subarray sum (Kadane’s Algorithm)
+6.Best time to buy and sell stock (single transaction)
+7.Move all zeros to end
+8.Find second largest element
+9.Rotate array
+10.Merge two sorted arrays
+__________________________________________________________
+ 
+**STRING QUESTIONS (Very Common in L1)
+
+1.First non-repeating character
+2.Check palindrome
+3.Anagram check
+4.Count frequency of characters
+5.Longest substring without repeating characters
+6.Reverse words in sentence
+7.Remove duplicate characters from string
+
+___________________________________________________________
+
+**HASHMAP / SET BASED QUESTIONS
+
+1.Find duplicates using Set
+2.Group anagrams
+3.Frequency sort
+4.Find majority element
+5.Detect cycle in array (basic concept)
+
+____________________________________________________________
+
+**JAVA 8 STREAM QUESTIONS (Very Likely)
+
+1.Find duplicate elements using Stream
+2.Group employees by department
+3.Find department with >= 3 employees
+4.Sort list by salary
+5.Find second highest salary
+6.Convert List to Map
+7.Flatten list of lists using flatMap
+8.Count occurrences using groupingBy
+
+You MUST be comfortable explaining:
+map, flatMap, filter, reduce, collect, groupingBy, counting, Optional usage
+
+____________________________________________________________
+
+**SQL QUESTIONS
+1.Second highest salary
+2.Joins (left, right, inner, full)
+3.UNION vs UNION ALL
+4.Find duplicate records
+5.Group by + having
+6.Departments with >= 3 employees
+
+____________________________________________________________
+
+**BASIC LOGIC / EDGE CASE THINKING
+
+1.Fibonacci (iterative vs recursive)
+2.Prime number check
+3.Factorial
+4.Swap numbers without temp
+5.Armstrong number
+
+_____________________________________________________________
+
+**SLIGHTLY ADVANCED (Sometimes Asked)
+1. LRU cache concept
+2. Thread-safe HashMap
+3. Producer-consumer problem
+4. Singleton implementation
